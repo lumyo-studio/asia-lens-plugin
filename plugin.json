@@ -1,0 +1,26 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "asia-lens",
+  "displayName": "Asia Lens",
+  "version": "1.0.0",
+  "description": "Asia-Pacific business and tech news: daily summary, article search, full articles, weekly recap and topic follow-up. Read-only.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "What is in the Asia Lens news today?",
+    "Find articles about TSMC.",
+    "Give me this week's Asia Lens recap."
+  ],
+  "author": {
+    "name": "Lumyo Studio",
+    "url": "https://asialens.io"
+  },
+  "homepage": "https://asialens.io/connecter-claude/",
+  "license": "Proprietary",
+  "keywords": [
+    "news",
+    "asia",
+    "business",
+    "technology"
+  ],
+  "repository": "https://github.com/lucas77090/asia-lens-plugin"
+}
