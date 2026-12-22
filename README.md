@@ -12,11 +12,11 @@ Asia-Pacific business, tech and markets news for AI assistants. Ask an ordinary 
 
 ## Install
 
-- Skills only, in any compatible agent: `npx skills add lucas77090/asia-lens-plugin`
-- Claude Code, skills and server: `/plugin marketplace add lucas77090/asia-lens-plugin`, then `/plugin install asia-lens@asia-lens`
+- Skills only, in any compatible agent: `npx skills add lumyo-studio/asia-lens-plugin`
+- Claude Code, skills and server: `/plugin marketplace add lumyo-studio/asia-lens-plugin`, then `/plugin install asia-lens@asia-lens`
 - Claude and other MCP clients: add `https://asialens.io/mcp` as a remote (Streamable HTTP) server
-- Gemini CLI: `gemini extensions install https://github.com/lucas77090/asia-lens-plugin`
-- Antigravity: `agy plugin install https://github.com/lucas77090/asia-lens-plugin`
+- Gemini CLI: `gemini extensions install https://github.com/lumyo-studio/asia-lens-plugin`
+- Antigravity: `agy plugin install https://github.com/lumyo-studio/asia-lens-plugin`
 
 ## Try it
 
