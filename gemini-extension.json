@@ -1,7 +1,7 @@
 {
   "name": "asia-lens",
-  "version": "1.0.0",
-  "description": "Asia-Pacific business and tech news: daily summary, article search, full articles, weekly recap and topic follow-up. Read-only.",
+  "version": "1.2.0",
+  "description": "Asia-Pacific business, tech and markets news: company files, comparisons, what changed since a date, daily and weekly briefs, sourced figures. Read-only.",
   "mcpServers": {
     "asialens": {
       "httpUrl": "https://asialens.io/mcp"

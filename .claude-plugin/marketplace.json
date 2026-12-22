@@ -1,0 +1,14 @@
+{
+  "name": "asia-lens",
+  "owner": {
+    "name": "Lumyo Studio"
+  },
+  "plugins": [
+    {
+      "name": "asia-lens",
+      "source": "./",
+      "description": "Asia-Pacific business, tech and markets news: company files, comparisons, briefs and sourced figures."
+    }
+  ],
+  "description": "Asia Lens: Asia-Pacific business, tech and markets news for Claude."
+}

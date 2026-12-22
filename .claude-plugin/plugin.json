@@ -1,0 +1,26 @@
+{
+  "name": "asia-lens",
+  "displayName": "Asia Lens",
+  "version": "1.2.0",
+  "description": "Asia-Pacific business, tech and markets news in Claude: company files, comparisons, what changed since a date, daily and weekly briefs, sourced figures. Read-only, no account.",
+  "author": {
+    "name": "Lumyo Studio",
+    "url": "https://asialens.io"
+  },
+  "homepage": "https://asialens.io/connecter-claude/",
+  "repository": "https://github.com/lucas77090/asia-lens-plugin",
+  "license": "Proprietary",
+  "keywords": [
+    "asia",
+    "news",
+    "business",
+    "semiconductors",
+    "china",
+    "japan",
+    "korea",
+    "taiwan",
+    "india",
+    "company-watch"
+  ],
+  "privacyPolicyUrl": "https://asialens.io/politique-de-confidentialite"
+}
