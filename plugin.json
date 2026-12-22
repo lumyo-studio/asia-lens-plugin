@@ -1,8 +1,7 @@
 {
-  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "asia-lens",
   "displayName": "Asia Lens",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "description": "Asia-Pacific business, tech and markets news: company files, comparisons, what changed since a date, daily and weekly briefs, sourced figures. Read-only.",
   "suggestedPrompts": [
     "What is new with TSMC since last month?",

@@ -10,13 +10,9 @@ Asia-Pacific business, tech and markets news for AI assistants. Ask an ordinary 
 | `asia-news-brief` | A daily brief, a weekly recap, a search by topic or country |
 | `asia-sector-figures` | Sourced figures and an overview of a sector |
 
-## Install
+## Connector
 
-- Skills only, in any compatible agent: `npx skills add lumyo-studio/asia-lens-plugin`
-- Claude Code, skills and server: `/plugin marketplace add lumyo-studio/asia-lens-plugin`, then `/plugin install asia-lens@asia-lens`
-- Claude and other MCP clients: add `https://asialens.io/mcp` as a remote (Streamable HTTP) server
-- Gemini CLI: `gemini extensions install https://github.com/lumyo-studio/asia-lens-plugin`
-- Antigravity: `agy plugin install https://github.com/lumyo-studio/asia-lens-plugin`
+The skills use the Asia Lens connector, a remote read-only server at https://asialens.io/mcp. It needs no account and no key. How to connect it: https://asialens.io/connecter-claude/
 
 ## Try it
 
@@ -27,10 +23,10 @@ Asia-Pacific business, tech and markets news for AI assistants. Ask an ordinary 
 
 ## Good to know
 
-- 11 read-only tools, no account, no key.
+- 11 read-only tools.
 - Articles are written in French; the assistant answers in your language.
 - The archive covers about three months. About 50 large Asian companies have a file.
 - The search terms the assistant sends go to asialens.io, with no account or identity. A search that finds nothing is noted for up to 12 months, without IP address. [Privacy policy](https://asialens.io/politique-de-confidentialite).
 - No live prices and no investment advice.
 
-Documentation: https://asialens.io/connecter-claude/. Publisher: Lumyo Studio, https://asialens.io.
+Publisher: Lumyo Studio, https://asialens.io.

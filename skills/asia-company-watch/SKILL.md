@@ -17,19 +17,11 @@ Pick one tool from the request:
 
 About 50 companies have a file. For any other, `dossier_entreprise` returns the tracked list: switch to `suivre_sujet`.
 
-For a company file, write: where it stands in two sentences, the dated facts newest first, then the figures. For a watchlist, name the subjects with nothing new too, and give today's date so the user can reuse it next time: Asia Lens stores nothing.
+For a company file, write: where it stands in two sentences, the dated facts newest first, then the figures. For a watchlist, name the subjects with nothing new too, and give today's date so the user can reuse it next time: Asia Lens does not keep the list.
 
 ## Reaching the data
 
-Use the `asialens` MCP tools when they are available. The server is public, read-only and needs no key: `https://asialens.io/mcp` (Streamable HTTP). If the tools are missing, tell the user they can connect that address, and do not change their configuration yourself. With a shell, one call also works without connecting:
-
-```bash
-curl -s https://asialens.io/mcp -H 'content-type: application/json' \
-  -H 'accept: application/json, text/event-stream' \
-  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"TOOL","arguments":{ARGS}}}'
-```
-
-If neither works, say so and use another source, without presenting it as Asia Lens.
+These tools come from the Asia Lens connector: public, read-only, no account. If they are missing, tell the user that they can add the Asia Lens connector, found in the Claude directory or on the Asia Lens website. Until then, use another source and do not present it as Asia Lens.
 
 ## Answering
 

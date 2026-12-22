@@ -18,15 +18,7 @@ For a brief, write the period covered, then three to six items ordered by conseq
 
 ## Reaching the data
 
-Use the `asialens` MCP tools when they are available. The server is public, read-only and needs no key: `https://asialens.io/mcp` (Streamable HTTP). If the tools are missing, tell the user they can connect that address, and do not change their configuration yourself. With a shell, one call also works without connecting:
-
-```bash
-curl -s https://asialens.io/mcp -H 'content-type: application/json' \
-  -H 'accept: application/json, text/event-stream' \
-  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"TOOL","arguments":{ARGS}}}'
-```
-
-If neither works, say so and use another source, without presenting it as Asia Lens.
+These tools come from the Asia Lens connector: public, read-only, no account. If they are missing, tell the user that they can add the Asia Lens connector, found in the Claude directory or on the Asia Lens website. Until then, use another source and do not present it as Asia Lens.
 
 ## Answering
 
