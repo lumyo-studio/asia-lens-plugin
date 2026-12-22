@@ -22,5 +22,9 @@
     "india",
     "company-watch"
   ],
-  "privacyPolicyUrl": "https://asialens.io/politique-de-confidentialite"
+  "privacyPolicyUrl": "https://asialens.io/politique-de-confidentialite",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://asialens.io/connecter-claude/",
+  "supportUrl": "https://asialens.io/contact",
+  "termsOfServiceUrl": "https://asialens.io/cgu"
 }
