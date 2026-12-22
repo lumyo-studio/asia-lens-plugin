@@ -1,6 +1,6 @@
 {
   "name": "asia-lens",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Asia-Pacific business, tech and markets news: company files, comparisons, what changed since a date, daily and weekly briefs, sourced figures. Read-only.",
   "mcpServers": {
     "asialens": {

@@ -2,9 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "asia-lens",
   "displayName": "Asia Lens",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Asia-Pacific business, tech and markets news: company files, comparisons, what changed since a date, daily and weekly briefs, sourced figures. Read-only.",
-  "logo": "assets/logo.png",
   "suggestedPrompts": [
     "What is new with TSMC since last month?",
     "Compare BYD and Toyota in the news over 30 days.",
